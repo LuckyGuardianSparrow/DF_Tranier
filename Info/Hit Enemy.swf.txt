@@ -1,0 +1,3 @@
+This will hit the enemy without taking a turn to attack.
+If all of the opponents are dead, you will have to attack normally once to end the battle.
+By spooks of CEF.
