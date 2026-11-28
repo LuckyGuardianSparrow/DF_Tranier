@@ -1,0 +1,2 @@
+This SWF will end the battle you are currently in.
+Warning- It won't make you win the battle.
