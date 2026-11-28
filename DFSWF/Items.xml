@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+<Default Name="Custom Item" Description="My Custom Item" Type="Melee" Category="Weapon" EquipSpot="Weapon" ItemType="Sword" Element="Bacon" Icon="Metal" SwfFile="" Level="1" MinDamage="0" MaxDamage="100" Rarity="1337" Resistances="Darkness, 150" Bonus="10" Str="10" Dex="10" Int="10" Luk="10" Cha="10" End="10" MeleeDef="10" RangeDef="10" MagicDef="10" Crit="10" Parry="10" Dodge="10" Block="10"/>
+</Items>
