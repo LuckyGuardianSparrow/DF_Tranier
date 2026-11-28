@@ -1,0 +1,162 @@
+Quest IDs:
+
+4 Battle Arena
+5 Marsh Madness
+6 The Root of all Sneevil
+7 Falconreach
+8 Elemental Cave
+12 Creepy Undead Forest
+13 Elemental Attack
+14 Enchanted Grove
+15 Amityvale
+16 Sneevil Box Fort
+17 Save The Mill!
+18 Beach Vacation Invasion
+19 Forest Cave (DA Quest)
+20 Bandit Camp
+21 Waterfall Secret Cave (DA Quest)
+23 Fiery Heart of Mt. Shining Star
+24 Watery Exploration (DA Quest)
+25 It's A Dirty Job
+26 Desert Tomb (DA Quest)
+27 The Deep Freeze (DA Quest)
+28 The Undead Dungeon (DA Quest)
+29 Slay Gorgok
+30 Willowshire Burns! (Event)
+31 Race to the KeyGems
+32 Spirits in the Inn
+33 Whale of a good time! (TEST)
+36 Friday The 13th - Part III (Event)
+37 Chaos Weaver Web Site (DA Quest)
+38 Critter Cave
+39 The Crystal Shard
+41 Goldfishing
+42 Hot Headed
+43 Taming Snailmail
+44 Cat Up A Tree (DA Quest)
+45 Stump Hunting (DA Quest)
+46 Dementons Treat (DA Quest)
+47 The Grinders Paw
+48 Admin Menu
+49 GM Arena
+50 Bungle in the Jungle
+51 The Construct
+52 You need more iron in your diet
+53 Growing Problems
+54 A Hero is Bored
+55 Hydra Boss
+56 Zorbak's Prank
+57 Ambush In The Bushes
+58 Sir Koffagus Sarcophagus
+59 The VurrMen Ruins
+60 Ice Dragon Invasion (Event)
+62 VurrMen Tunnels
+63 Alls Well That Ends Well
+64 Sir Jings Weapons
+65 Friday The 13th III, Finale!
+66 Night Of The Living Pumpkins
+67 Pumpkin Pi Bomber
+68 Artix von Krieger
+69 The Pumpkin Patch
+70 Well, Well, Well.
+71 The Keep Invasion
+72 Sneevil-Jistu Dojo
+73 Sneevil Boxopolis
+74 The Cave of Glaisaurus (DA Quest)
+75 Techno-Turkey Terror
+76 Aeris Battlespire
+77 Aeris Minor Tournament
+78 Dragon Arena
+79 100 Rooms of Fiery Doom!
+80 Frostvale
+81 PostWar Frostvale
+82 A Frostvale Tale (Event)
+83 Icemaster Yeti's Cave
+84 Haunted House
+85 Crystal Clear Lake
+86 Yaga Stone Circle
+87 Crypt of the Risen (DA Quest)
+88 The Vampire Tower
+89 Sir Vey's Camp
+90 For The Birds
+91 The Mollo Tree
+92 A Piece Of (Fruit)Cake!
+93 Missing Equipment
+94 Burn It All!
+95 Big Daddy's Pad
+96 Snuggle-Gram Delivery!
+97 Love Is In The Air
+98 Jimmy Eye Ball (Event) (DA Quest)
+99 The Irismancer (Invasion of the Eyes!) (Event)
+100 The Black Dragon Box
+101 Return To The Intro
+102 The Worst Prank Ever
+103 The Sweetest Thing
+104 A Golden Opportunity
+105 Give Until It Hurts
+106 Defeat Gananana!
+107 Opening The Black Box
+108 Bassault's Assault
+109 Xan Bossfight (Event)
+110 The Hot Gates
+111 The Sneevil Dumpsite
+112 Egg Recovery
+113 Crossing The Line
+114 Summoning Help
+115 Breakfast With Warlic
+116 Battle Krakhim
+117 A Visit To Cysero
+118 The Dread Dragonmaster
+119 The Hydra's Lair (DA Quest)
+120 IGN Quest (Nothing ATM)
+121 Dracotest ---TEST---
+122 Sepulchure's Flying Fortress
+123 The Temple Of The Four Winds
+124 Pro Pain (spidermancer quest gone)
+125 Miner's Barracks
+126 What's mine is mine
+127 A Named Elemental
+128 The River Of Fire
+129 The Hatching
+130 Titans of BattleOn!
+131 Sunbreeze Grove
+132 The DragonLord Armor (DA Quest)
+133 Mad Skillz (DA Quest)
+134 Togzilla Attacks
+135 The Plot Thickens
+136 Fetching Fire
+137 Everyone Knows It's Windy
+138 The Pure Pool
+139 Doomwood Destroyer
+140 Undead Assult
+141 Castle Ruin
+142 Mystery Doors
+143 Death Knight
+144 Xan's Volcano Fortress
+145 The End? (DA Quest)
+146 Ospry Cove
+147 Irate Pirate
+148 Water Breathing Potions
+149 Belly of the Beast
+150 Cleaning House
+151 Ruins of Kordana
+152 The First Pirate vs. Ninja War
+153 Attack of the Ninjas!
+154 Attack of the Pirates!
+155 Rhubarb Special Quest (DA Quest)
+156 Thyton Special Quest (DA Quest)
+157 Golum Problem
+158 Boxes of Ninja
+159 Captains Orders
+160 Chart Captors
+161 Stealing Back Stars
+162 The Haunted Dojo
+163 Shadow of the Wind Village
+164 Gorgok Returns
+165 Rolith Test (TEST)
+166 Pumpkin King's Curse
+167 Creating Cauldron Candy
+168 Sugar Rush Hour
+169 Tricks and Treats
+170 Zorbak's Back!
+171 Run of Kessel
