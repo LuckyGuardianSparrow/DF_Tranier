@@ -1,0 +1,15 @@
+Class IDs:
+
+1 Adventurer
+2 Warrior
+3 Mage
+4 Rouge
+7 Guardian
+8 ChickenCowLord
+12 DragonLord
+13 Dragon Rider
+14 DeathKnight
+15 Pirate
+16 Dread Pirate
+20 Ninja
+21 PumpkinLord
