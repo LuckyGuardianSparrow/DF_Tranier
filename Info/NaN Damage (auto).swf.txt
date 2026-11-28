@@ -1,0 +1,1 @@
+After activating this, whenever you attack, you will hit NaN (a.k.a. infinity) damage.
